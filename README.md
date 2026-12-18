@@ -7,14 +7,15 @@ I graduated from **IIT Tirupati** in 2025 as **valedictorian across all branches
 ### 🤖 Selected work at UT Austin
 
 - **Pavlakos Lab (Jan–Aug 2026):** Built a pipeline to estimate 3D object poses and reconstruct scenes from real robot demonstrations using VGGT, COLMAP, and 3D Gaussian Splatting.
-- **Butterfly:** Co-developed tests that edit images to check whether generated visual question-answering programs change (or preserve) their answers as expected.
-- **MimicGen policy fine-tuning:** Implemented SAC and PPO fine-tuning for pretrained behavior-cloning policies in a team project on simulated robot manipulation.
+- **[Butterfly](https://github.com/shumeraa/butterfly):** Co-developed tests that edit images to check whether generated visual question-answering programs change (or preserve) their answers as expected.
+- **[MimicGen policy fine-tuning](https://github.com/RishiAstra/robot-learning-project):** Implemented SAC and PPO fine-tuning for pretrained behavior-cloning policies in a team project on simulated robot manipulation.
 - **[TimesliceRatchet](https://github.com/Hraelzyr/timeslice-ratchet):** Built a userspace C tool that adjusts Linux scheduling time slices and priorities using context-switch counters. In a mixed CPU/I/O benchmark, direct-I/O read throughput rose 8.4% with 0.75% fewer CPU benchmark events.
 
 ### 💻 Earlier research and projects
 
 - **B.Tech. thesis:** Developed CARD, an off-policy reinforcement learning method that matched or exceeded Soft Actor-Critic returns at comparable step counts on four MuJoCo tasks.
-- **IISc research:** Worked on constrained reinforcement learning for safe navigation and built a prototype I/O cache for federated learning on HPC systems.
+- **IISc constrained RL:** Worked on constrained reinforcement learning for safe navigation.
+- **IISc ML systems:** Built a prototype I/O cache for federated learning on HPC systems.
 - **More code:** [Nachos kernel extensions](https://github.com/Hraelzyr/tribble-of-death), [an interpreter for a subset of Lua](https://github.com/Hraelzyr/SpeakingLua), and [a team-built transcription service](https://github.com/Aeromaster213/swe-web-app).
 
 ## 🛠️ Languages and tools
