@@ -1,45 +1,38 @@
-## About Me 👋
+## Hi, I'm Arvind 👋
 
--   Currently pursuing my M.S. in Computer Science at **UT Austin**.
--   Graduated from **IIT Tirupati** with a B.Tech in CSE (Minor in AI) as the **President's Prize Winner (Valedictorian)** across all branches (9.66/10 CGPA).
--   My interest is in **Reinforcement Learning**, especially as applied to deep learning, generative AI and robotics.
+I'm an **M.S. student in Computer Science at UT Austin** (expected May 2027). I'm interested in reinforcement learning, robot learning, and 3D computer vision. I also like building and benchmarking Linux systems tools.
 
-### 🤖 AI/ML Research & Project Highlights
+I graduated from **IIT Tirupati** in 2025 as **valedictorian across all branches**, earning the President's Prize. My B.Tech. was in Computer Science and Engineering, with a minor in AI.
 
--   **B.Tech Thesis (RL):** Developed **CARD**, a novel reinforcement learning algorithm that replaces policy gradient with cross-entropy matching on reference distributions to achieve superior sample efficiency, matching or exceeding SAC on MuJoCo tasks.
--   **IISc Research (Constrained RL):** Explored a novel critic-actor approach for constrained RL, proving its viability in Safety-Gym's navigation environments.
--   **IISc Research (ML Systems):** Delivered a novel I/O framework to optimize **federated ML training** in HPC environments by using LD_PRELOAD to intercept `read()` syscalls in order to avoid network bottlenecks.
--   **Adversarial ML:** Worked on improving an adversarial attack against **Vision Transformers** on ImageNet, improving attack success by >3%.
--   **MLOps:** Wrote a [containerised audio/video transcription service](https://github.com/Aeromaster213/swe-web-app) using ML as part of a team, using an all-OSS stack (Docker, Whisper, Fairseq).
+### 🤖 Selected work at UT Austin
 
-### 💻 Other Key CS Projects
+- **Pavlakos Lab (Jan–Aug 2026):** Built a pipeline to estimate 3D object poses and reconstruct scenes from real robot demonstrations using VGGT, COLMAP, and 3D Gaussian Splatting.
+- **Butterfly:** Co-developed tests that edit images to check whether generated visual question-answering programs change (or preserve) their answers as expected.
+- **MimicGen policy fine-tuning:** Implemented SAC and PPO fine-tuning for pretrained behavior-cloning policies in a team project on simulated robot manipulation.
+- **[TimesliceRatchet](https://github.com/Hraelzyr/timeslice-ratchet):** Built a userspace C tool that adjusts Linux scheduling time slices and priorities using context-switch counters. In a mixed CPU/I/O benchmark, direct-I/O read throughput rose 8.4% with 0.75% fewer CPU benchmark events.
 
--   **Kernel Development:** Modified the NachOS kernel to add a variety of features from [demand paging to message passing](https://github.com/Hraelzyr/tribble-of-death).
--   **Compiler Design:** Wrote an [interpreter](https://github.com/Hraelzyr/SpeakingLua) for a subset of Lua, as part of a team.
--   **Processor Design:** Developed an ARM-inspired processor design as part of a course project in IITT, as part of a team.
+### 💻 Earlier research and projects
 
-## 🗣️ Languages and Tools:
+- **B.Tech. thesis:** Developed CARD, an off-policy reinforcement learning method that matched or exceeded Soft Actor-Critic returns at comparable step counts on four MuJoCo tasks.
+- **IISc research:** Worked on constrained reinforcement learning for safe navigation and built a prototype I/O cache for federated learning on HPC systems.
+- **More code:** [Nachos kernel extensions](https://github.com/Hraelzyr/tribble-of-death), [an interpreter for a subset of Lua](https://github.com/Hraelzyr/SpeakingLua), and [a team-built transcription service](https://github.com/Aeromaster213/swe-web-app).
 
-### Core ML Stack
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Farama Gymnasium](https://img.shields.io/badge/Farama%20Gymnasium-D00000?style=for-the-badge&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+## 🛠️ Languages and tools
 
-### Other Languages & Tools
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Rust](https://img.shields.io/badge/Rust-000000.svg?style=for-the-badge&logo=Rust&logoColor=white)
+- **Languages:** Python, C, C++, Rust
+- **Reinforcement learning and simulation:** PyTorch, CleanRL, Gymnasium, MuJoCo, Robosuite
+- **3D vision:** OpenCV, VGGT, COLMAP, 3D Gaussian Splatting
+- **Systems:** Linux, Docker, Git, gdb, Valgrind
 
-## 🏆 Achievements & Honors
--   **President's Prize (Valedictorian)**, IIT Tirupati
--   **Institute Prize (B.Tech CSE Stream Topper)**, IIT Tirupati
--   Awarded for Academic Excellence (stream topper) in 2022, 2023 and 2024.
--   Awarded for second-highest overall CGPA in 2021.
--   **Kishore Vaigyanik Protsahan Yojana (KVPY)** Scholar (AIR 81)
--   NTSE Scholar since 2019
--   Topped NPTEL "Natural Language Processing" MOOC (Top 5%)
+## 🏆 Selected honors
 
-## 📫 Contact me :
+- **President's Prize, IIT Tirupati (2025):** Valedictorian across all B.Tech. branches (9.66/10 CGPA).
+- **Institute Prize, IIT Tirupati (2025):** Top graduate in Computer Science and Engineering.
+- **National scholarships:** KVPY Scholar (All India Rank 81, Stream A) and NTSE Scholar.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arvind-srinivas4n/)
+## 📫 Contact
 
-(I don't have much in the way of social media 😙)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/arvind-srinivas4n/)
 
 ## 😅 The state of my code, sometimes
 
